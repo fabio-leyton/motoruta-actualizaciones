@@ -1,16 +1,16 @@
 {
   "motoruta": {
-    "version": "0.20.0",
-    "build": 41,
-    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.20.0/MotoRuta-0.20.0.apk",
-    "sha256": "ba7cdb3d636a793172f9de539f8f039374a4f64198516ddf9dc25593f422accc",
+    "version": "0.21.0",
+    "build": 42,
+    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.0/MotoRuta-0.21.0.apk",
+    "sha256": "1cbf8972b95b36b5ad4576201ecd7657814249b9fe5d84a9deecf0a26a6b81e1",
     "sizeMb": 48,
     "highlights": [
-      "Nuevo: Caminata. Mide por dónde caminas, con la distancia, el tiempo, el ritmo y la ruta dibujada. No toca los datos de tu moto.",
-      "Viajes ahora tiene dos pestañas: En moto y A pie.",
-      "Puedes exportar la ruta de una caminata para verla en Google Earth, Strava y otras apps.",
-      "En Ajustes > Caminata puedes poner el largo de tu paso y tu peso para ver los pasos y las calorías aproximados.",
-      "Las distancias de menos de 1 km ahora se ven en metros."
+      "SOAT, técnico-mecánica y otros vencimientos: la app avisa al mes, a los 15 días, a la semana y todos los días la última semana. Si se vence, lo sigue recordando.",
+      "Aceite y otros mantenimientos: avisa por km y por fecha, con varios avisos a medida que se acerca.",
+      "En Inicio, cada alerta tiene Renovar o Ya lo hice, y Ya lo vi para callarla solo hasta el siguiente aviso.",
+      "Taller te dice qué dato falta para poder avisarte, y los intervalos se pueden escribir en meses.",
+      "En Ajustes, Probar aviso te muestra si los avisos llegan bien a tu teléfono."
     ]
   }
 }
