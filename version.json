@@ -1,16 +1,15 @@
 {
   "motoruta": {
-    "version": "0.21.0",
-    "build": 42,
-    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.0/MotoRuta-0.21.0.apk",
-    "sha256": "1cbf8972b95b36b5ad4576201ecd7657814249b9fe5d84a9deecf0a26a6b81e1",
+    "version": "0.21.1",
+    "build": 43,
+    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.1/MotoRuta-0.21.1.apk",
+    "sha256": "b0d1979617e540e978664bbdb6d4e585da973a6d3a49ac019130e24264d3ed0e",
     "sizeMb": 48,
     "highlights": [
-      "SOAT, técnico-mecánica y otros vencimientos: la app avisa al mes, a los 15 días, a la semana y todos los días la última semana. Si se vence, lo sigue recordando.",
-      "Aceite y otros mantenimientos: avisa por km y por fecha, con varios avisos a medida que se acerca.",
-      "En Inicio, cada alerta tiene Renovar o Ya lo hice, y Ya lo vi para callarla solo hasta el siguiente aviso.",
-      "Taller te dice qué dato falta para poder avisarte, y los intervalos se pueden escribir en meses.",
-      "En Ajustes, Probar aviso te muestra si los avisos llegan bien a tu teléfono."
+      "Nuevo botón Corregir en las líneas del medidor: si la app bajó una línea y tu moto todavía no, dile cuántas marca.",
+      "Si tu moto todavía no está en reserva, la app ya no te dice que lo estás.",
+      "Después de corregir, la app calcula cuánto le puede quedar a la línea según lo más que ha durado antes.",
+      "La app aprende mejor cuánto dura cada línea."
     ]
   }
 }
