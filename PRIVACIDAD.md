@@ -1,6 +1,6 @@
 # Política de privacidad de MotoRuta
 
-**Vigente desde:** 20 de noviembre de 2026
+**Vigente desde:** 1 de diciembre de 2026
 
 **Versión de la app:** 0.20.0 o posterior
 
@@ -28,7 +28,8 @@ Contacto para temas de privacidad: WhatsApp +57 311 806 8358.
   cada gasolinera donde registras una tanqueada, para escogerla sola la próxima vez
   que tanquees ahí, y el lugar de cada tanqueada, para mostrarte dónde fue cuando la
   edites. La dirección no se guarda: se busca al mirarla.
-- **Recorridos y viajes:** kilómetros, destinos y tramos que planeas.
+- **Recorridos y viajes:** kilómetros, líneas que marca el medidor (y si fue una
+  corrección de lo que calculó la app), destinos y tramos que planeas.
 - **Viajes con GPS:** fecha, hora, kilómetros, destino, avisos de gasolina y **la
   ruta recorrida** (un punto de ubicación cada 50 metros, aproximadamente), la
   velocidad promedio y máxima, y cómo se comportó la señal del GPS.
