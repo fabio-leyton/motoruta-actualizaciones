@@ -1,15 +1,14 @@
 {
   "motoruta": {
-    "version": "0.21.1",
-    "build": 43,
-    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.1/MotoRuta-0.21.1.apk",
-    "sha256": "b0d1979617e540e978664bbdb6d4e585da973a6d3a49ac019130e24264d3ed0e",
+    "version": "0.21.2",
+    "build": 44,
+    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.2/MotoRuta-0.21.2.apk",
+    "sha256": "7cdce6f8f47d0fe9220e5d2a4c25191dc7e5f5590d3d69bc2a11f271d74866e2",
     "sizeMb": 48,
     "highlights": [
-      "Nuevo botón Corregir en las líneas del medidor: si la app bajó una línea y tu moto todavía no, dile cuántas marca.",
-      "Si tu moto todavía no está en reserva, la app ya no te dice que lo estás.",
-      "Después de corregir, la app calcula cuánto le puede quedar a la línea según lo más que ha durado antes.",
-      "La app aprende mejor cuánto dura cada línea."
+      "Cuando marcas que entró la reserva, Inicio te dice que ya estás en reserva y cuánto te queda de ella",
+      "Si al tanquear en reserva no anotas los km que llevabas en ella, la app te pregunta y te ofrece el de tu marca",
+      "Un tramo al que le falta ese dato ya no daña tu rendimiento promedio: queda como estimado y te dice qué tanqueada corregir"
     ]
   }
 }
