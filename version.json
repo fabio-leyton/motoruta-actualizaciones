@@ -1,14 +1,14 @@
 {
   "motoruta": {
-    "version": "0.21.2",
-    "build": 44,
-    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.2/MotoRuta-0.21.2.apk",
-    "sha256": "7cdce6f8f47d0fe9220e5d2a4c25191dc7e5f5590d3d69bc2a11f271d74866e2",
+    "version": "0.21.3",
+    "build": 45,
+    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.3/MotoRuta-0.21.3.apk",
+    "sha256": "8a4d45331b2e889769b4cb190b6ae35db7d163aedc4313cb52693a450c96084b",
     "sizeMb": 48,
     "highlights": [
-      "Cuando marcas que entró la reserva, Inicio te dice que ya estás en reserva y cuánto te queda de ella",
-      "Si al tanquear en reserva no anotas los km que llevabas en ella, la app te pregunta y te ofrece el de tu marca",
-      "Un tramo al que le falta ese dato ya no daña tu rendimiento promedio: queda como estimado y te dice qué tanqueada corregir"
+      "El trip y los km en reserva ya aceptan decimales: si escribes 58,2 se guarda 58,2 y no 582",
+      "Si el trip no cuadra con el odómetro que escribiste, la app te pregunta antes de guardar",
+      "Un tramo con un rendimiento imposible ya no daña tu promedio ni tu autonomía: queda como dato por revisar"
     ]
   }
 }
