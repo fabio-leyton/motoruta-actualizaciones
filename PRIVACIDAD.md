@@ -1,8 +1,8 @@
 # Política de privacidad de MotoRuta
 
-**Vigente desde:** 1 de diciembre de 2026
+**Vigente desde:** 14 de diciembre de 2026
 
-**Versión de la app:** 0.20.0 o posterior
+**Versión de la app:** 0.22.0 o posterior
 
 MotoRuta es una app para Android que registra el consumo de gasolina, los
 recorridos, los viajes y el mantenimiento de tus motos. Esta política explica qué
@@ -37,8 +37,11 @@ Contacto para temas de privacidad: WhatsApp +57 311 806 8358.
   punto de ubicación cada 10 metros, aproximadamente), ritmo, velocidad, subida
   aproximada, nombre si le pones uno y cómo se comportó la señal del GPS. No
   pertenecen a ninguna moto.
-- **Mantenimiento y gastos:** servicios, talleres, costos, vencimientos (SOAT,
-  técnico-mecánica) y observaciones.
+- **Mantenimiento y gastos:** servicios, talleres, costos y observaciones.
+- **Documentos y vencimientos:** la fecha de vencimiento del SOAT, la
+  técnico-mecánica, tu licencia de conducción y los demás que agregues (impuesto,
+  seguro), y las observaciones que escribas. La app no pide el
+  número ni fotos de los documentos.
 - **Ajustes y licencia:** preferencias de la app y el estado de tu licencia. Si
   usas las caminatas, también el largo de tu paso y, solo si lo escribes, **tu
   peso**, que se usan para contar pasos y calorías aproximados.
@@ -79,7 +82,7 @@ Fuera de eso, solo se lee una vez en los casos de la tabla.
 - **Respaldos e informes.** La app guarda copias en la carpeta Descargas de tu
   teléfono. Si compartes un respaldo o un PDF, quien lo reciba
   podrá ver lo que contiene. Los respaldos pueden cifrarse con contraseña desde
-  Ajustes > Respaldos. Los respaldos incluyen la ubicación de tus gasolineras y de
+  el menú, en Respaldos. Los respaldos incluyen la ubicación de tus gasolineras y de
   tus tanqueadas, las rutas de tus viajes y caminatas y, si lo escribiste, tu
   peso.
 - **Rutas de tus viajes y caminatas.** Desde el detalle de un viaje con GPS puedes
