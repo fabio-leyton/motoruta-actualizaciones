@@ -1,14 +1,16 @@
 {
   "motoruta": {
-    "version": "0.21.3",
-    "build": 45,
-    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.21.3/MotoRuta-0.21.3.apk",
-    "sha256": "8a4d45331b2e889769b4cb190b6ae35db7d163aedc4313cb52693a450c96084b",
+    "version": "0.22.0",
+    "build": 46,
+    "apk": "https://github.com/fabio-leyton/motoruta-actualizaciones/releases/download/v0.22.0/MotoRuta-0.22.0.apk",
+    "sha256": "b9b89972655dd9a32e30ab7a23503421edf4fc5ad032a00aa0d63378e3f313e6",
     "sizeMb": 48,
     "highlights": [
-      "El trip y los km en reserva ya aceptan decimales: si escribes 58,2 se guarda 58,2 y no 582",
-      "Si el trip no cuadra con el odómetro que escribiste, la app te pregunta antes de guardar",
-      "Un tramo con un rendimiento imposible ya no daña tu promedio ni tu autonomía: queda como dato por revisar"
+      "Nuevo menú ☰ en todas las ventanas, con todo lo de tu moto y de la app en un solo lugar",
+      "Documentos y vencimientos: SOAT, técnico-mecánica y licencia de conducción, junto con el impuesto, el seguro y lo demás que se te venza",
+      "Si un documento obligatorio se vence, la app lo muestra en rojo hasta que pongas la fecha nueva",
+      "Inicio más corto y ordenado; en Gasolina, tus tanqueadas salen de primeras",
+      "Para volver de una ventana usa el botón Atrás del teléfono"
     ]
   }
 }
